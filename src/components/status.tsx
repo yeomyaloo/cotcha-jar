@@ -79,6 +79,8 @@ export function ReviewBadge({ decision }: { decision?: ReviewDecision }) {
 const CATEGORY_TONES: Record<string, Tone> = {
   SQL: 'red',
   COMMAND: 'red',
+  BACKDOOR: 'red',
+  LISTENER: 'orange',
   DESERIALIZATION: 'red',
   CODE_INJECTION: 'red',
   EXPRESSION_INJECTION: 'orange',
