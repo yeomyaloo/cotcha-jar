@@ -81,6 +81,7 @@ const CATEGORY_TONES: Record<string, Tone> = {
   COMMAND: 'red',
   BACKDOOR: 'red',
   LISTENER: 'orange',
+  EXPOSED_PORT: 'orange',
   DESERIALIZATION: 'red',
   CODE_INJECTION: 'red',
   EXPRESSION_INJECTION: 'orange',
